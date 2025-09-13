@@ -1,0 +1,23 @@
+{
+  "workbench.colorTheme": "Origamid",
+  "editor.fontSize": 16,
+  "editor.lineHeight": 1.6,
+  "editor.tabSize": 2,
+  "editor.minimap.enabled": false,
+  "editor.wordWrap": "on",
+  "files.autoSave": "afterDelay",
+  "zenMode.fullScreen": false,
+  "zenMode.centerLayout": false,
+  "zenmode.showTabs": "single",
+  "liveServer.settings.donotShowInfoMsg": true,
+  "diffEditor.wordWrap": "on",
+  "liveServer.settings.donotVerifyTags": true,
+  "breadcrumbs.filePath": "off",
+  "outline.icons": false,
+  "code-runner.runInTerminal": false,
+  "workbench.statusBar.visible": false,
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+  "workbench.iconTheme": "material-icon-theme",
+  "git.suggestSmartCommit": false,
+  "git.confirmSync": false
+}

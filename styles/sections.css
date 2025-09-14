@@ -14,7 +14,7 @@ section header{
             height: 16px;
         }
 
-        &:hover span {
+        &:hover span{
             background-image: url(../assets/icons/ArrowRight-hover.svg);
         }
     }
